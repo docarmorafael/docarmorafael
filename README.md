@@ -2,7 +2,7 @@
 
 ### Front-end | Back-end | Banco de Dados
 
-Bem-vindo ao meu GitHub!
+Bem-vindo ao meu perfil!
 
 Minha trajetória na tecnologia começou na infância, com o interesse por videogames, que despertou minha curiosidade sobre o funcionamento das máquinas. Com o tempo, essa paixão se expandiu para sistemas computacionais, nos quais sempre tive facilidade para explorar e aprender novas funcionalidades. Hoje, busco transformar essa afinidade natural com a tecnologia em conhecimento e desenvolvimento de software, construindo minha carreira na área.
 
